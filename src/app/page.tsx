@@ -1,5 +1,9 @@
 import { Alert } from '@/components/bootstrap';
 
+export const metadata = {
+  title: 'Home Page - Image Gallery',
+};
+
 const Home = () => {
   return (
     <div>
