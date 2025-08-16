@@ -2,6 +2,7 @@ import { Alert } from '@/components/bootstrap';
 
 export const metadata = {
   title: 'Home Page - Image Gallery',
+  description: 'A practice project to see how next.js works',
 };
 
 const Home = () => {
